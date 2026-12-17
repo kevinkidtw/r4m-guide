@@ -26,7 +26,7 @@ SSH_OPTS=(-o StrictHostKeyChecking=no -o ConnectTimeout=20)
 DOCKER_BIN="/var/packages/ContainerManager/target/usr/bin"
 REMOTE_DIR="/volume1/docker/r4m-guide"
 COMPOSE_DIR="/volume1/docker/ccmtc-official"
-SITE_URL="https://ccmtc.mooo.com/r4m/"
+SITE_URL="https://ccmtc.tw/r4m/"
 
 echo "=== 步驟 1：連線檢查 ==="
 if ! ssh "${SSH_OPTS[@]}" -o BatchMode=yes "${HOST}" true 2>/dev/null; then

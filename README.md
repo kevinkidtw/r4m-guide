@@ -8,7 +8,7 @@
 > 存取設定統一在 `ccmtc-official/ccmtc-portal/src/config/sites.mjs`（`auth: null`）。
 > 下文的通行碼相關章節保留作為紀錄；日後要恢復，在該檔把 `auth` 改回註解中的設定，並在 NAS 的 `.env` 補回環境變數即可。
 
-2027 世界機關王 R4M 基礎組 A／B／C 三車的程式說明網站，掛在 `https://ccmtc.mooo.com/r4m/`，公開瀏覽。
+2027 世界機關王 R4M 基礎組 A／B／C 三車的程式說明網站，掛在 `https://ccmtc.tw/r4m/`，公開瀏覽。
 
 - A／B 車：KSB 搖桿（micro:bit radio）或手機 V7RC 遙控，同一支程式靠開機選單切換車編號
 - C 車：程式自主循跡取料
